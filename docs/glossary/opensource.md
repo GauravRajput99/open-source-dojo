@@ -1,0 +1,1 @@
+Open source is software whose source code is publicly available for everyone to view, use, modify, and share according to its license. Developers worldwide can collaborate to improve projects, fix bugs, add features, and enhance documentation. It encourages learning, teamwork, innovation, and community-driven software development.
