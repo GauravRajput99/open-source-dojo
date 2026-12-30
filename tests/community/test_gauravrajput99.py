@@ -1,4 +1,3 @@
-
 import pytest
 
 from dojo.numbers import lcm
